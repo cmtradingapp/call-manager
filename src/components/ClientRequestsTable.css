@@ -1,0 +1,57 @@
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  border-radius: 4px;
+}
+
+.client-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.client-table th {
+  padding: 10px 16px;
+  text-align: left;
+  color: #8b8fa8;
+  font-weight: 500;
+  font-size: 12px;
+  background-color: #12151f;
+  border-bottom: 1px solid #252836;
+  letter-spacing: 0.02em;
+}
+
+.client-table td {
+  padding: 10px 16px;
+  color: #c5c8d6;
+  border-bottom: 1px solid #1e2132;
+}
+
+.client-table tbody tr:hover {
+  background-color: #1c1f30;
+}
+
+.amount {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+.bold {
+  font-weight: 700;
+  color: #e8eaf0;
+}
+
+.national-id-cell {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.warning-icon {
+  color: #f59e0b;
+  font-size: 13px;
+  line-height: 1;
+  cursor: help;
+}
